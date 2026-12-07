@@ -1,0 +1,3 @@
+.venv
+# Large ML model files
+datasets/pipeline.pkl
