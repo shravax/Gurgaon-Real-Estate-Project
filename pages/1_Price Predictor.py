@@ -17,7 +17,7 @@ button, input, label, p, h1, h2, h3, h4, h5, h6 {
 </style>
 """, unsafe_allow_html=True)
 
-
+st.set_page_config(page_title="Price Predictor")
 
 # property_type	sector	bedRoom	bathroom
 # balcony	agePossession	built_up_area	servant room
